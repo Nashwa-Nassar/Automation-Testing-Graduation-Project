@@ -1,0 +1,24 @@
+{
+  "validLogin": [
+    { "username": "Admin", "password": "admin123" }
+  ],
+  "invalidLogin": [
+    { "username": "wrongUser", "password": "wrongPass" },
+    { "username": "Admin", "password": "wrong123" }
+  ],
+  "knownEmployee": [
+    { "name": "Chris" }
+  ],
+  "unknownEmployee": [
+    { "name": "zzzNoSuchPerson987" }
+  ],
+  "addEmployeeNegative": [
+    { "lastName": "OnlyLast" }
+  ],
+  "addEmployee": [
+    { "firstName": "Nashwa", "lastName": "Auto" }
+  ],
+  "sidebarMenu": [
+    { "items": "Admin,PIM,Leave,Time,Recruitment,My Info,Performance,Dashboard,Directory" }
+  ]
+}
